@@ -223,6 +223,6 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 
 <div align="center">
 
-Made by [Your Name](https://github.com/your-username) — Star this repo if you found it helpful.
+Made by [Ayush Maurya](https://github.com/ayush6077) — Star this repo if you found it helpful.
 
 </div>
